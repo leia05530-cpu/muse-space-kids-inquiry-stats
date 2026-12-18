@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "儿童探究与统计学习",
+  "version": "1.0.0",
+  "category": "学习",
+  "tags": [
+    "儿童",
+    "探究",
+    "统计"
+  ],
+  "summary": "疑问墙、周末探究、作品收藏与统计测验",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

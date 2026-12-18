@@ -1,0 +1,8 @@
+{
+  "description": "儿童探究记录周末游戏作品收藏、统计检定学习测验。",
+  "entry": "client/dist/index.html",
+  "name": "儿童探究与统计学习",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "kids-inquiry-stats"
+}
